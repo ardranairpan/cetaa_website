@@ -1,0 +1,267 @@
+/* RESET & BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1a237e;
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #f5c518;
+}
+
+/* HERO SECTION */
+.hero {
+    background: linear-gradient(135deg, #1a237e, #283593, #c62828);
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 56px;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 35px;
+    opacity: 0.9;
+}
+
+.btn {
+    background-color: #f5c518;
+    color: #1a237e;
+    padding: 14px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: transform 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* ABOUT SECTION */
+.about {
+    text-align: center;
+    padding: 70px 40px;
+    background-color: #f5f5f5;
+}
+
+.about h2 {
+    font-size: 36px;
+    color: #1a237e;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 18px;
+    color: #444;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+/* ...your existing code above... */
+
+.about p {
+    font-size: 18px;
+    color: #444;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 40px;
+    background-color: #1a237e;
+    flex-wrap: wrap;
+}
+
+.stat-box {
+    text-align: center;
+    color: white;
+}
+
+.stat-box h3 {
+    font-size: 48px;
+    color: #f5c518;
+    font-weight: bold;
+}
+
+.stat-box p {
+    font-size: 16px;
+    margin-top: 8px;
+    opacity: 0.85;
+}
+
+/* FOOTER */
+footer {
+    background-color: #111;
+    color: #aaa;
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+    line-height: 2;
+}
+/* RENOVATION PAGE */
+.reno-hero {
+    background: linear-gradient(135deg, #b71c1c, #1a237e);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.reno-hero h1 {
+    font-size: 52px;
+    margin-bottom: 15px;
+}
+
+.reno-hero p {
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+.reno-sub {
+    margin-top: 15px;
+    font-size: 16px !important;
+    color: #f5c518;
+}
+
+.reno-overview {
+    padding: 60px 80px;
+    background: #fff;
+    text-align: center;
+}
+
+.reno-overview h2 {
+    font-size: 36px;
+    color: #1a237e;
+    margin-bottom: 20px;
+}
+
+.reno-overview p {
+    font-size: 17px;
+    color: #444;
+    max-width: 800px;
+    margin: 0 auto 15px;
+    line-height: 1.8;
+}
+
+.reno-objectives {
+    padding: 60px 40px;
+    background: #f5f5f5;
+    text-align: center;
+}
+
+.reno-objectives h2 {
+    font-size: 36px;
+    color: #1a237e;
+    margin-bottom: 40px;
+}
+
+.obj-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.obj-card {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    width: 220px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.obj-card:hover {
+    transform: translateY(-8px);
+}
+
+.obj-card h3 {
+    font-size: 20px;
+    color: #1a237e;
+    margin-bottom: 12px;
+}
+
+.obj-card p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.reno-cta {
+    background: #1a237e;
+    color: white;
+    text-align: center;
+    padding: 80px 40px;
+}
+
+.reno-cta h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.reno-cta p {
+    font-size: 17px;
+    max-width: 650px;
+    margin: 0 auto 35px;
+    opacity: 0.9;
+    line-height: 1.8;
+}
+
+.btn-donate {
+    background: #f5c518;
+    color: #1a237e;
+    padding: 16px 45px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    transition: transform 0.3s;
+}
+
+.btn-donate:hover {
+    transform: scale(1.05);
+}
